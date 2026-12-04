@@ -1,0 +1,251 @@
+{
+ "strategy": {
+  "atr_period": 14,
+  "stop_atr_mult": 0.75,
+  "target_r": 1.5,
+  "entry_buffer_atr": 0.1,
+  "sma_fast": 20,
+  "sma_slow": 50,
+  "rsi_period": 14,
+  "rsi_min": 40,
+  "rsi_max": 75,
+  "backtest_days": 252,
+  "min_samples": 20,
+  "max_trades": 5
+ },
+ "spread_source": "eToro, cotización del 4-dic-2026 09:20 UTC",
+ "instruments": [
+  {
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "yahoo": "MU",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00154
+  },
+  {
+   "symbol": "CCJ",
+   "name": "Cameco",
+   "yahoo": "CCJ",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00044
+  },
+  {
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "yahoo": "META",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00049
+  },
+  {
+   "symbol": "IREN",
+   "name": "Iris Energy",
+   "yahoo": "IREN",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00456
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA",
+   "yahoo": "NVDA",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00062
+  },
+  {
+   "symbol": "RKLB",
+   "name": "Rocket Lab",
+   "yahoo": "RKLB",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00485
+  },
+  {
+   "symbol": "CSIQ",
+   "name": "Canadian Solar",
+   "yahoo": "CSIQ",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00226
+  },
+  {
+   "symbol": "MELI",
+   "name": "MercadoLibre",
+   "yahoo": "MELI",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.02741
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle",
+   "yahoo": "ORCL",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00088
+  },
+  {
+   "symbol": "BOIL",
+   "name": "ProShares Ultra Natural Gas",
+   "yahoo": "BOIL",
+   "type": "ETF EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00053
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "yahoo": "MSFT",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00087
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple",
+   "yahoo": "AAPL",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00069
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "yahoo": "TSLA",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.0007
+  },
+  {
+   "symbol": "CLSK",
+   "name": "CleanSpark",
+   "yahoo": "CLSK",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00935
+  },
+  {
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "yahoo": "AMD",
+   "type": "Acción EE. UU.",
+   "tradable": true,
+   "spread_pct": 0.00134
+  },
+  {
+   "symbol": "SPX500",
+   "name": "S&P 500",
+   "yahoo": "^GSPC",
+   "type": "Índice",
+   "tradable": false,
+   "spread_pct": 5e-05
+  },
+  {
+   "symbol": "NSDQ100",
+   "name": "Nasdaq 100",
+   "yahoo": "^NDX",
+   "type": "Índice",
+   "tradable": false,
+   "spread_pct": 5e-05
+  },
+  {
+   "symbol": "NQSE.DE",
+   "name": "iShares Nasdaq 100 EUR Hedged",
+   "yahoo": "NQSE.DE",
+   "type": "ETF Europa",
+   "tradable": false,
+   "spread_pct": 0.00039
+  },
+  {
+   "symbol": "OIL",
+   "name": "Petróleo WTI",
+   "yahoo": "CL=F",
+   "type": "Materia prima",
+   "tradable": false,
+   "spread_pct": 0.00012
+  },
+  {
+   "symbol": "GOLD",
+   "name": "Oro",
+   "yahoo": "GC=F",
+   "type": "Materia prima",
+   "tradable": false,
+   "spread_pct": 5e-05
+  },
+  {
+   "symbol": "SILVER",
+   "name": "Plata",
+   "yahoo": "SI=F",
+   "type": "Materia prima",
+   "tradable": false,
+   "spread_pct": 0.00023
+  },
+  {
+   "symbol": "COPPER.FUT",
+   "name": "Cobre",
+   "yahoo": "HG=F",
+   "type": "Materia prima",
+   "tradable": false,
+   "spread_pct": 0.0009
+  },
+  {
+   "symbol": "EURUSD",
+   "name": "EUR/USD",
+   "yahoo": "EURUSD=X",
+   "type": "Divisa",
+   "tradable": false,
+   "spread_pct": 1e-05
+  },
+  {
+   "symbol": "USDJPY",
+   "name": "USD/JPY",
+   "yahoo": "JPY=X",
+   "type": "Divisa",
+   "tradable": false,
+   "spread_pct": 1e-05
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "yahoo": "BTC-USD",
+   "type": "Cripto",
+   "tradable": false,
+   "spread_pct": 0.0
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "yahoo": "ETH-USD",
+   "type": "Cripto",
+   "tradable": false,
+   "spread_pct": 0.00012
+  },
+  {
+   "symbol": "SOL",
+   "name": "Solana",
+   "yahoo": "SOL-USD",
+   "type": "Cripto",
+   "tradable": false,
+   "spread_pct": 0.00038
+  },
+  {
+   "symbol": "ADA",
+   "name": "Cardano",
+   "yahoo": "ADA-USD",
+   "type": "Cripto",
+   "tradable": false,
+   "spread_pct": 0.00044
+  },
+  {
+   "symbol": "Crypto10",
+   "name": "Crypto 10 Index",
+   "yahoo": "",
+   "type": "Cripto",
+   "tradable": false,
+   "spread_pct": 0.002
+  }
+ ]
+}
