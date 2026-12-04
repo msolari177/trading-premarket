@@ -1,0 +1,33 @@
+indice,regla,crisis,resultado
+SPY,T1,Burbuja puntocom 2000-2002,-0.1847
+SPY,T1,Crisis financiera 2007-2009,-0.1348
+SPY,T1,Covid 2020,-0.1887
+SPY,T1,Bajista 2022,-0.092
+SPY,T2,Burbuja puntocom 2000-2002,-0.0568
+SPY,T2,Crisis financiera 2007-2009,-0.0823
+SPY,T2,Covid 2020,-0.1878
+SPY,T2,Bajista 2022,-0.1402
+SPY,T3,Burbuja puntocom 2000-2002,-0.0496
+SPY,T3,Crisis financiera 2007-2009,-0.0374
+SPY,T3,Covid 2020,-0.115
+SPY,T3,Bajista 2022,-0.1616
+SPY,BH,Burbuja puntocom 2000-2002,-0.472
+SPY,BH,Crisis financiera 2007-2009,-0.5477
+SPY,BH,Covid 2020,-0.334
+SPY,BH,Bajista 2022,-0.2406
+QQQ,T1,Burbuja puntocom 2000-2002,-0.4419
+QQQ,T1,Crisis financiera 2007-2009,-0.1421
+QQQ,T1,Covid 2020,-0.2197
+QQQ,T1,Bajista 2022,-0.1691
+QQQ,T2,Burbuja puntocom 2000-2002,-0.3985
+QQQ,T2,Crisis financiera 2007-2009,-0.1994
+QQQ,T2,Covid 2020,-0.1984
+QQQ,T2,Bajista 2022,-0.122
+QQQ,T3,Burbuja puntocom 2000-2002,-0.3388
+QQQ,T3,Crisis financiera 2007-2009,-0.2248
+QQQ,T3,Covid 2020,-0.2723
+QQQ,T3,Bajista 2022,-0.0751
+QQQ,BH,Burbuja puntocom 2000-2002,-0.8271
+QQQ,BH,Crisis financiera 2007-2009,-0.5135
+QQQ,BH,Covid 2020,-0.2723
+QQQ,BH,Bajista 2022,-0.3365

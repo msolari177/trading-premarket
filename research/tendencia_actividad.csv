@@ -1,0 +1,9 @@
+indice,regla,tiempo_invertido,cambios_de_posicion,cambios_por_año
+SPY,T1,0.774,216,6.5
+SPY,T2,0.769,49,1.5
+SPY,T3,0.779,46,1.4
+SPY,BH,1.0,0,0.0
+QQQ,T1,0.739,189,7.0
+QQQ,T2,0.733,63,2.3
+QQQ,T3,0.722,51,1.9
+QQQ,BH,1.0,0,0.0
