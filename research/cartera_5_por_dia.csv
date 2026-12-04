@@ -1,0 +1,11 @@
+regla,muestra,dias_con_operacion,R_medio_por_dia,total_R,caida_max_R
+A,entrenamiento,1046,-1.0997,-1150.2,1150.2
+A,prueba,125,-1.2113,-151.4,153.3
+B,entrenamiento,1046,-0.5547,-580.2,581.5
+B,prueba,125,-0.7518,-94.0,98.3
+C,entrenamiento,329,-0.0962,-31.7,36.9
+C,prueba,45,0.1042,4.7,5.5
+D,entrenamiento,955,-0.1711,-163.4,182.3
+D,prueba,122,-0.2257,-27.5,41.1
+E,entrenamiento,1076,-0.1897,-204.1,225.7
+E,prueba,126,-0.3471,-43.7,52.8
