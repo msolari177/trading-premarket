@@ -1,0 +1,26 @@
+name: Backtest filtro de tendencia
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python research_trend.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "premarket-bot"
+          git config user.email "premarket-bot@users.noreply.github.com"
+          git pull --rebase
+          git add research/
+          git diff --cached --quiet || git commit -m "Backtest filtro de tendencia $(date -u +%Y-%m-%d)"
+          git push
